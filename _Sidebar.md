@@ -6,7 +6,7 @@
 * [Modelo conceptual](Modelo-conceptual)
 ----------------------
 ### Prototipo
-* [prototipo](protoripo)
+* [Prototipo](Prototipo)
 ----------------------
 ### Historias de usuario
 * [Historias de Usuario](Historias-de-usuario#listado-de-historias-de-usuario)
