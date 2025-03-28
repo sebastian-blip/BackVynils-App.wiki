@@ -1,6 +1,7 @@
 ### Proyecto
 * [Introducción del proyecto](Introducción-proyecto)
-* [Acuerdo y flujo de trabajo](Acuerdo-y-flujo-de-trabajo)
+* [Acuerdo](Acuerdo)
+* [Flujo de trabajo](Flujo-de-trabajo)
 ----------------------
 ### Modelo conceptual
 * [Modelo conceptual](Modelo-conceptual)
