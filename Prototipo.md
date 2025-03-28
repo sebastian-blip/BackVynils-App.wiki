@@ -1,1 +1,1 @@
-[Prototipo Figma][(https://www.figma.com/proto/hoJ2IrMLkAUkbVtrmVuZrJ/Vynils-App?t=MnftRpMJriljvgGE-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&node-id=1-1588&starting-point-node-id=1%3A1588)]
+[Prototipo Figma][https://www.figma.com/proto/hoJ2IrMLkAUkbVtrmVuZrJ/Vynils-App?t=MnftRpMJriljvgGE-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&node-id=1-1588&starting-point-node-id=1%3A1588]
