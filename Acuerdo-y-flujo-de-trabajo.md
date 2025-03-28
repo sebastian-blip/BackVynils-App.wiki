@@ -2,10 +2,6 @@
 |---------------|--------------|----------------|
 | Todos los lunes        | Todo el equipo | Mínimo 1 hora a las 7 pm |
 
-| Nombre                         | Ubicación (url/directorio)                                      | Propósito                                                                     |
-|---------------------------------|-----------------------------------------------------------------|-------------------------------------------------------------------------------|
-| BackVynils-App        | https://github.com/sebastian-blip/BackVynils-App | Gestionar los cambios y avances del código del proyecto del curso             |
-| Repositorio local de desarrollo | /ruta/al/repositorio/decadamiembro/BackVynils-App                  | Gestionar los cambios y avances del código que se hagan localmente            |
 
 | Número de Acuerdo | Acuerdo |
 |------------------|---------|
@@ -22,5 +18,10 @@
 | **Lugar** | Las reuniones se llevarán a cabo de manera virtual a través de Microsoft Teams o Google Meet. |
 | **Gestión de tareas** | Se utilizará un tablero en **Trello** para asignar y dar seguimiento a las tareas de cada miembro del equipo.<br>Se usará **OneDrive** para almacenar documentación relevante. |
 | **Asegurar cumplimiento** | Se realizarán revisiones periódicas de avances en las reuniones.<br>Se establecerán fechas límite internas para evitar acumulación de tareas.<br>Habrá comunicación constante en **Slack** para resolver dudas y coordinar avances. |
+
+| Nombre                         | Ubicación (url/directorio)                                      | Propósito                                                                     |
+|---------------------------------|-----------------------------------------------------------------|-------------------------------------------------------------------------------|
+| BackVynils-App        | https://github.com/sebastian-blip/BackVynils-App | Gestionar los cambios y avances del código del proyecto del curso             |
+| Repositorio local de desarrollo | /ruta/al/repositorio/decadamiembro/BackVynils-App                  | Gestionar los cambios y avances del código que se hagan localmente            |
 
 
