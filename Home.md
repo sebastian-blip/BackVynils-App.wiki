@@ -6,7 +6,7 @@
 
 |Nombre | Correo |
 |------ | ------ |
-|JULIAN FELIPE DAZA RENDON | jf.dazar1@uniandes.edu.co |
-|JULIAN FELIPE DAZA RENDON | jf.dazar1@uniandes.edu.co |
-|JULIAN FELIPE DAZA RENDON | jf.dazar1@uniandes.edu.co |
+|SEBASTIAN BETANCOURTH ZAPATA | s.betancourth@uniandes.edu.co |
+|MAYRA ALEJANDRA PINZON SUAREZ | ma.pinzons1@uniandes.edu.co |
+|YUELY ADRIANA ARCE ARIAS | y.arcea@uniandes.edu.co |
 |OMAR FERNANDO MUÑOZ MARTINEZ | of.munoz@uniandes.edu.co |
