@@ -1,0 +1,1 @@
+[Prototipo Figma](https://www.figma.com/design/hoJ2IrMLkAUkbVtrmVuZrJ/Vynils-App?t=fTgjSzc8kbuCyDzy-1)
