@@ -1,6 +1,6 @@
 | Día de Reunión | Participantes | Hora de Reunión |
 |---------------|--------------|----------------|
-| Lunes        | Todo el equipo | Mínimo 1 hora a las 7 pm |
+| Todos los lunes        | Todo el equipo | Mínimo 1 hora a las 7 pm |
 
 | Nombre                         | Ubicación (url/directorio)                                      | Propósito                                                                     |
 |---------------------------------|-----------------------------------------------------------------|-------------------------------------------------------------------------------|
