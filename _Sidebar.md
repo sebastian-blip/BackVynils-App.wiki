@@ -3,9 +3,6 @@
 * [Acuerdo](Acuerdo)
 * [Flujo de trabajo](Flujo-de-trabajo)
 ----------------------
-### Modelo conceptual
-* [Modelo conceptual](Modelo-conceptual)
-----------------------
 ### Prototipo
 * [Prototipo](Prototipo)
 ----------------------
