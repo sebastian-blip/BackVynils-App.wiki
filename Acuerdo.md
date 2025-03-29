@@ -1,10 +1,10 @@
 | Aspecto | Descripción |
 |---------|------------|
-| **Frecuencia de reuniones** | Se realizarán reuniones grupales semanales los sábados en la mañana. Además, habrá reuniones adicionales en caso de ser necesario. |
+| **Frecuencia de reuniones** | Se realizarán reuniones grupales semanales los lunes a las 7pm. Además, habrá reuniones adicionales en caso de ser necesario. |
 | **Días y hora** | Sábados a partir de las 7:00 AM (trabajo grupal obligatorio).<br>Domingos en la mañana (opcional, según necesidades).<br>Encuentros adicionales entre semana en horario de 5:00 PM a 8:00 PM si es necesario. |
-| **Lugar** | Las reuniones se llevarán a cabo de manera virtual a través de Microsoft Teams o Google Meet. |
-| **Gestión de tareas** | Se utilizará un tablero en **Trello** para asignar y dar seguimiento a las tareas de cada miembro del equipo.<br>Se usará **OneDrive** para almacenar documentación relevante. |
-| **Asegurar cumplimiento** | Se realizarán revisiones periódicas de avances en las reuniones.<br>Se establecerán fechas límite internas para evitar acumulación de tareas.<br>Habrá comunicación constante en **Slack** para resolver dudas y coordinar avances. |
+| **Lugar** | Las reuniones se llevarán a cabo de manera virtual a través de Google Meet. |
+| **Gestión de tareas** | Se utilizará un tablero en GitHub para asignar y dar seguimiento a las tareas de cada miembro del equipo.<br>Se usará **Drive** para almacenar documentación relevante, videos e imágenes. |
+| **Asegurar cumplimiento** | Se realizarán revisiones periódicas de avances en las reuniones.<br>Se establecerán fechas límite internas para evitar acumulación de tareas.<br>Habrá comunicación constante en el grupo de **Whastapp** para resolver dudas y coordinar avances. |
 
 
 | Número de Acuerdo | Acuerdo |
