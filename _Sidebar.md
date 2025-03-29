@@ -10,5 +10,5 @@
 * [Historias de Usuario](Historias-de-usuario#listado-de-historias-de-usuario)
 ----------------------
 ### Documentos por Sprint
-* [Documentos por Sprint](Documentos-por-Sprint)
+* Sprint 0
 
