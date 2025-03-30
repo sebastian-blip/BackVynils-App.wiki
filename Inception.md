@@ -6,7 +6,7 @@
 
 | Tarea | Descripción | Sprint |
 |-------|------------|--------|
-| T001  | Diseñar la UI para la pantalla del catálogo de álbumes | Sprint 1 |
+| T001  | Diseñar la UI para la pantalla del catálogo de álbumes | Sprint 0 |
 | T002  | Implementar la obtención de datos desde la API | Sprint 1 |
 | T003  | Desarrollar la navegación desde home al catálogo | Sprint 2 |
 | T004  | Implementar el manejo de errores sin conexión | Sprint 2 |
