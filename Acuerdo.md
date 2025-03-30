@@ -1,12 +1,16 @@
+## Metodología de trabajo
 | Aspecto | Descripción |
 |---------|------------|
-| **Frecuencia de reuniones** | Se realizarán reuniones grupales semanales de organización y trabajo |
-| **Días y hora** | Lunes a partir de las 7:00 PM para planeación (obligatorio).<br>Se programarán reuniones de trabajo grupal durante la semana a partir de las 7:30pm a través del grupo de WhatsApp.<br>Domingos en la tarde (opcional, según necesidades de entrega).|
-| **Lugar** | Las reuniones se llevarán a cabo de manera virtual a través de Google Meet. Si falla Meet usaremos Teams |
-| **Gestión de tareas** | Se utilizará un tablero en GitHub para asignar y dar seguimiento a las tareas de cada miembro del equipo.<br>Se usará **Drive** para almacenar documentación relevante, videos e imágenes. |
-| **Asegurar cumplimiento** | Se realizarán revisiones periódicas de avances a través del grupo de WhatsApp.<br>Se establecerán fechas límite internas, en los días de planeación, para evitar acumulación de tareas.<br>Habrá comunicación constante en el grupo de **Whastapp** para resolver dudas y coordinar avances. |
+| **Frecuencia de reuniones** | Se realizarán reuniones grupales semanales para planeación y seguimiento, además de sesiones de trabajo colaborativo según necesidad. |
+| **Días y hora** | **Lunes a las 7:00 PM** (obligatorio) para planeación y alineación.<br>**Sesiones de trabajo grupal** durante la semana a partir de las 7:30 PM, programadas según disponibilidad del equipo.<br>**Domingos en la tarde** (opcional, según necesidades de entrega). |
+| **Lugar** | Las reuniones serán virtuales a través de **Google Meet**. En caso de fallas, usaremos **Teams** como alternativa. |
+| **Medios de comunicación** | Se usará **WhatsApp** para comunicación rápida y coordinación diaria.<br>**Google Meet/Teams** para reuniones sincrónicas.<br>**GitHub Issues** y el **tablero en GitHub** para la gestión y seguimiento de tareas. |
+| **Gestión de tareas** | Se asignarán y darán seguimiento a las tareas mediante el **tablero de GitHub**.<br>**Drive** se utilizará para almacenar documentación relevante, videos e imágenes. |
+| **Toma de decisiones** | Las decisiones clave se discutirán en las reuniones de planeación y se documentarán en **GitHub**.<br>Si se requiere una decisión urgente fuera de reunión, se consultará en **WhatsApp**, buscando consenso entre los miembros. |
+| **Colaboración y división del trabajo** | Se promoverá el trabajo en equipo con apoyo mutuo ante bloqueos.<br>Las tareas se dividirán según habilidades y disponibilidad de cada miembro.<br>Se compartirán conocimientos y recursos para fortalecer el aprendizaje del equipo. |
+| **Asegurar cumplimiento** | Se realizarán revisiones periódicas de avances en las reuniones y en **WhatsApp**.<br>Se establecerán **fechas límite internas** en las reuniones de planeación para evitar acumulación de tareas.<br>Habrá comunicación constante para resolver dudas y coordinar avances. |
 
-
+## Acuerdos
 | Número de Acuerdo | Acuerdo |
 |------------------|---------|
 | **Acuerdo 1** | **Trabajo en equipo**<br>• La escucha activa, la comunicación efectiva y la empatía.<br>• El esfuerzo conjunto para alcanzar las metas establecidas en estos acuerdos.<br>• El reconocimiento y aprovechamiento de nuestras fortalezas individuales para avanzar como equipo y cumplir con las entregas.<br>• Espacios para promover la cultura del equipo y fortalecer nuestras dinámicas de trabajo. |
