@@ -16,7 +16,7 @@
 
 | Tarea | Descripción | Sprint |
 |-------|------------|--------|
-| T006  | Diseñar la UI para la pantalla de detalle de álbum | Sprint 1 |
+| T006  | Diseñar la UI para la pantalla de detalle de álbum | Sprint 0 |
 | T007  | Implementar la navegación desde el catálogo al detalle | Sprint 2 |
 | T008  | Obtener y mostrar los datos desde la API | Sprint 2 |
 | T009  | Manejo de errores sin conexión | Sprint 3 |
@@ -26,7 +26,7 @@
 
 | Tarea | Descripción | Sprint |
 |-------|------------|--------|
-| T011  | Diseñar la UI para la pantalla de artistas | Sprint 1 |
+| T011  | Diseñar la UI para la pantalla de artistas | Sprint 0 |
 | T012  | Implementar la obtención de datos desde la API | Sprint 2 |
 | T013  | Implementar paginación y búsqueda de artistas | Sprint 2 |
 | T014  | Manejo de errores sin conexión | Sprint 3 |
@@ -36,7 +36,7 @@
 
 | Tarea | Descripción | Sprint |
 |-------|------------|--------|
-| T016  | Diseñar la UI para la pantalla de detalle de artista | Sprint 1 |
+| T016  | Diseñar la UI para la pantalla de detalle de artista | Sprint 0 |
 | T017  | Implementar la navegación desde la lista al detalle | Sprint 2 |
 | T018  | Obtener y mostrar los datos desde la API | Sprint 2 |
 | T019  | Manejo de errores sin conexión | Sprint 3 |
@@ -46,7 +46,7 @@
 
 | Tarea | Descripción | Sprint |
 |-------|------------|--------|
-| T021  | Diseñar la UI para la pantalla de creación de álbum | Sprint 1 |
+| T021  | Diseñar la UI para la pantalla de creación de álbum | Sprint 0 |
 | T022  | Implementar formulario de creación | Sprint 2 |
 | T023  | Conectar con la API para almacenar los datos | Sprint 2 |
 | T024  | Implementar la navegación y retorno a la lista | Sprint 3 |
@@ -56,7 +56,7 @@
 
 | Tarea | Descripción | Sprint |
 |-------|------------|--------|
-| T026  | Diseñar la UI para la funcionalidad de asignar artista | Sprint 1 |
+| T026  | Diseñar la UI para la funcionalidad de asignar artista | Sprint 0 |
 | T027  | Implementar la pantalla de búsqueda de artistas | Sprint 2 |
 | T028  | Conectar con la API para actualizar los datos | Sprint 2 |
 | T029  | Implementar confirmación de asignación | Sprint 3 |
