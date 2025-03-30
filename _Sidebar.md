@@ -1,6 +1,6 @@
 ### Proyecto
 * [Introducción del proyecto](Introducción-proyecto)
-* [Acuerdo](Acuerdo)
+* [Contrato](Contrato)
 * [Flujo de trabajo](Flujo-de-trabajo)
 ----------------------
 ### Prototipo
