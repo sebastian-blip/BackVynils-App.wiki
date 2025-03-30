@@ -2,9 +2,9 @@
 
 ### Integrantes
 
-|Nombre | Correo |
-|------ | ------ |
-|SEBASTIAN BETANCOURTH ZAPATA | s.betancourth@uniandes.edu.co |
-|MAYRA ALEJANDRA PINZON SUAREZ | ma.pinzons1@uniandes.edu.co |
-|YUELY ADRIANA ARCE ARIAS | y.arcea@uniandes.edu.co |
-|OMAR FERNANDO MUÑOZ MARTINEZ | of.munoz@uniandes.edu.co |
+|Nombre | Correo | Usuario |
+|------ | ------ |------ |
+|SEBASTIAN BETANCOURTH ZAPATA | s.betancourth@uniandes.edu.co |sebastian-blip |
+|MAYRA ALEJANDRA PINZON SUAREZ | ma.pinzons1@uniandes.edu.co |------ |
+|YUELY ADRIANA ARCE ARIAS | y.arcea@uniandes.edu.co |YuelyArce |
+|OMAR FERNANDO MUÑOZ MARTINEZ | of.munoz@uniandes.edu.co |ofmunozm |
