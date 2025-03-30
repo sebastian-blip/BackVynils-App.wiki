@@ -14,4 +14,4 @@
 | [HU012](HU012) | Agregar músicos a una banda               | Como coleccionista quiero agregar músicos a una banda para actualizar su información.                                |             |
 | [HU013](HU013) | Crear premios                             | Como coleccionista quiero crear nuevos premios para poder asociarlos a los artistas.                                |             |
 | [HU014](HU014) | Agregar un premio a un artista           | Como coleccionista quiero agregar un premio a un artista para actualizar su información.                            |             |
-| [HU015](HU015) | Agregar un álbum a un artista            | Como coleccionista quiero agregar un álbum a un artista para actualizar su información.                             |             |
+| [HU015](HU015) | Agregar un álbum a un artista            | Como coleccionista quiero agregar un álbum a un artista para actualizar su información.                             |     ofmunozm        |
