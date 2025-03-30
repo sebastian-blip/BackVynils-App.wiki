@@ -2,13 +2,26 @@
 
 ## Historias de Usuario y Tareas
 
+### HU000 - Pantallas iniciales de la App -  puntos de las historias de usuario: 
+
+| Tarea | Descripción | Sprint |
+|-------|------------|--------|
+| T001  | Diseñar la UI para inicio de App | Sprint 0 |
+| T002  | Diseñar la UI para dashboard de App | Sprint 0 |
+| T003  | Diseñar navegación de App | Sprint 0 |
+| T004  | Desarrollar inicio de la App | Sprint 1 |
+| T005  | Implementar arquitectura y la obtención de datos desde la API para el dashboard | Sprint 1 |
+| T006  | Desarrollar dashboard de la App | Sprint 1 |
+
+
 ### HU001 - Consultar el catálogo de álbumes -  puntos de las historias de usuario: 
 
 | Tarea | Descripción | Sprint |
 |-------|------------|--------|
-| T001  | Diseñar la UI para la pantalla del catálogo de álbumes | Sprint 0 |
-| T002  | Implementar la obtención de datos desde la API | Sprint 1 |
-| T003  | Desarrollar la navegación desde home al catálogo | Sprint 2 |
+| T007  | Diseñar la UI para la pantalla del catálogo de álbumes | Sprint 0 |
+| T004  | Desarrollar pantalla de consulta de catálogo | Sprint 1 |
+| T008  | Implementar arquitectura y la obtención de datos desde la API | Sprint 1 |
+| T009  | Desarrollar la navegación desde dashboard al catálogo | Sprint 1 |
 
 
 ### HU002 - Consultar la información detallada de un álbum -  puntos de las historias de usuario: 
