@@ -2,7 +2,7 @@
 
 ## Historias de Usuario y Tareas
 
-### HU001 - Consultar el catálogo de álbumes
+### HU001 - Consultar el catálogo de álbumes -  puntos de las historias de usuario: 
 
 | Tarea | Descripción | Sprint |
 |-------|------------|--------|
@@ -12,7 +12,7 @@
 | T004  | Implementar el manejo de errores sin conexión | Sprint 2 |
 | T005  | Ajustes de responsividad y pruebas | Sprint 3 |
 
-### HU002 - Consultar la información detallada de un álbum
+### HU002 - Consultar la información detallada de un álbum -  puntos de las historias de usuario: 
 
 | Tarea | Descripción | Sprint |
 |-------|------------|--------|
@@ -22,7 +22,7 @@
 | T009  | Manejo de errores sin conexión | Sprint 3 |
 | T010  | Ajustes de responsividad y pruebas | Sprint 3 |
 
-### HU003 - Consultar el listado de artistas
+### HU003 - Consultar el listado de artistas -  puntos de las historias de usuario: 
 
 | Tarea | Descripción | Sprint |
 |-------|------------|--------|
@@ -32,7 +32,7 @@
 | T014  | Manejo de errores sin conexión | Sprint 3 |
 | T015  | Ajustes de responsividad y pruebas | Sprint 3 |
 
-### HU004 - Consultar la información detallada de un artista
+### HU004 - Consultar la información detallada de un artista -  puntos de las historias de usuario: 
 
 | Tarea | Descripción | Sprint |
 |-------|------------|--------|
@@ -42,7 +42,7 @@
 | T019  | Manejo de errores sin conexión | Sprint 3 |
 | T020  | Ajustes de responsividad y pruebas | Sprint 3 |
 
-### HU007 - Crear un álbum
+### HU007 - Crear un álbum -  puntos de las historias de usuario: 
 
 | Tarea | Descripción | Sprint |
 |-------|------------|--------|
@@ -52,7 +52,7 @@
 | T024  | Implementar la navegación y retorno a la lista | Sprint 3 |
 | T025  | Manejo de errores sin conexión y pruebas | Sprint 3 |
 
-### HU015 - Agregar un álbum a un artista
+### HU015 - Agregar un álbum a un artista -  puntos de las historias de usuario: 
 
 | Tarea | Descripción | Sprint |
 |-------|------------|--------|
