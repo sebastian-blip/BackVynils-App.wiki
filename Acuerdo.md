@@ -1,7 +1,7 @@
 | Aspecto | Descripción |
 |---------|------------|
 | **Frecuencia de reuniones** | Se realizarán reuniones grupales semanales de organización y trabajo |
-| **Días y hora** | Lunes a partir de las 7:00 PM para planeación (obligatorio).<br>Se programarán reuniones de trabajo grupal durante la semana a partir de las 7:30pm a través del grupo de WhatsApp.<br>Domingos en la mañana o tarde (opcional, según necesidades).|
+| **Días y hora** | Lunes a partir de las 7:00 PM para planeación (obligatorio).<br>Se programarán reuniones de trabajo grupal durante la semana a partir de las 7:30pm a través del grupo de WhatsApp.<br>Domingos en la tarde (opcional, según necesidades de entrega).|
 | **Lugar** | Las reuniones se llevarán a cabo de manera virtual a través de Google Meet. |
 | **Gestión de tareas** | Se utilizará un tablero en GitHub para asignar y dar seguimiento a las tareas de cada miembro del equipo.<br>Se usará **Drive** para almacenar documentación relevante, videos e imágenes. |
 | **Asegurar cumplimiento** | Se realizarán revisiones periódicas de avances a través del grupo de WhatsApp.<br>Se establecerán fechas límite internas, en los días de planeación, para evitar acumulación de tareas.<br>Habrá comunicación constante en el grupo de **Whastapp** para resolver dudas y coordinar avances. |
