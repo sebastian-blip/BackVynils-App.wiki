@@ -9,7 +9,7 @@
 ### Historias de usuario
 * [Historias de Usuario](Historias-de-usuario#listado-de-historias-de-usuario)
 ----------------------
-### Documentos por Sprint
+### Sprints
 * [Inception](Inception)
 * [Sprint 1](Sprint-1)
 * [Sprint 2](Sprint-2)
