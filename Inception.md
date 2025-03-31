@@ -68,7 +68,7 @@ Técnica de Estimación:
 
 | Iteración | Descripción | Sprint |
 |-------|------------|--------|
-| 2  | Implementar arquitectura y la obtención de datos desde la API | Sprint 2 |
+| 2  | Implementar integración API para detalle de un album | Sprint 2 |
 | 2  | Implementar la navegación desde el catálogo al detalle | Sprint 2 |
 
 
@@ -76,24 +76,27 @@ Técnica de Estimación:
 
 | Iteración | Descripción | Sprint |
 |-------|------------|--------|
-| 2  | Implementar arquitectura y la obtención de datos desde la API | Sprint 2 |
-| 2  | Implementar la navegación desde el dashboard al listado de artistas | Sprint 2 |
+| 2  | Implementar vista de lista de artistas | Sprint 2 |
+| 2  | Implementar integración API con vista de lista de artistas | Sprint 2 |
+| 2  | Implementar navegación desde home del app al listado de artistas | Sprint 2 |
 | 2  | Implementar paginación | Sprint 2 |
+| 2  | Ejecutar pruebas funcionales (Interfaz de usuario) | Sprint 2 |
+| 2  | Implementar unit tests | Sprint 2 |
 
 
 ### HU004 - Consultar la información detallada de un artista -  puntos de las historias de usuario: 5 
 
 | Iteración | Descripción | Sprint |
 |-------|------------|--------|
-| 2  | Implementar arquitectura y la obtención de datos desde la API | Sprint 2 |
-| 2  | Implementar la navegación desde la lista al detalle | Sprint 2 |
+| 2  | Implementar integración API para el detalle de un artista | Sprint 2 |
+| 2  | Implementar la navegación desde el catálogo al detalle | Sprint 2 |
 
 ### HU014 - Agregar un premio a un artista -  puntos de las historias de usuario: 8
 
 | Iteración | Descripción | Sprint |
 |-------|------------|--------|
-| 3  | Implementar la navegación para asignaciones de artista | Sprint 3 |
-| 3  | Implementar la pantalla de búsqueda de artistas | Sprint 3 |
+| 3  | Implementar la navegación para asignaciones de premios a un artista | Sprint 3 |
+| 3  | Implementar la pantalla de búsqueda de premios | Sprint 3 |
 | 3  | Implementar el modal de confirmación | Sprint 3 |
 | 3  | Implementar la acción de reasignación | Sprint 3 |
 | 3  | Conectar con la API para actualizar los datos | Sprint 3 |
