@@ -2,7 +2,7 @@
 
 Técnica de Estimación: 
 * Se utilizó Planning Poker y la escala de Fibonacci para la asignación de puntos a cada HU.
-* Se asignan tiempos estimados a los issues (tareas)
+* Se asignan tiempos estimados a los issues (tareas) (En minutos)
 
 ## Historias de Usuario
 
@@ -20,7 +20,7 @@ Técnica de Estimación:
 | 0  | Diseñar la UI para la pantalla de creación de premios | Sprint 0 |
 | 0  | Diseñar la UI para la funcionalidad de asignar premios a un artista | Sprint 0 |
 | 0  | Diseñar navegación de App | Sprint 0 |
-| 0  | Diseñar la UI para dashboard de App | Sprint 0 |
+| 0  | Diseñar la UI para home del App | Sprint 0 |
 
 ### HU000 - Pantallas iniciales de la App -  Puntos historias de usuario: 8
 
