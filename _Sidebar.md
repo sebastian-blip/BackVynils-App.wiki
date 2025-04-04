@@ -11,6 +11,8 @@
 ----------------------
 ### Sprints
 * [Inception](Inception)
+  * Reunion Semana 1
+  * Reunión Semana 2
 * [Sprint 1](Sprint-1)
 * [Sprint 2](Sprint-2)
 * [Sprint 3](Sprint-3)
