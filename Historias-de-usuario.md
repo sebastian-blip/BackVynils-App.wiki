@@ -12,6 +12,6 @@
 | [HU010](HU010) | Agregar artistas favoritos                | Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales.   |             |
 | [HU011](HU011) | Agregar álbum a coleccionista             | Como coleccionista quiero agregar un álbum para poder venderlo o intercambiarlo.                                     |             |
 | [HU012](HU012) | Agregar músicos a una banda               | Como coleccionista quiero agregar músicos a una banda para actualizar su información.                                |             |
-| [HU013](HU013) | Crear premios                             | Como coleccionista quiero crear nuevos premios para poder asociarlos a los artistas.                                |             |
-| [HU014](HU014) | Agregar un premio a un artista           | Como coleccionista quiero agregar un premio a un artista para actualizar su información.                            |             |
+| [HU013](HU013) | Crear premios                             | Como coleccionista quiero crear nuevos premios para poder asociarlos a los artistas.                                | Alejandra Pinzón             |
+| [HU014](HU014) | Agregar un premio a un artista           | Como coleccionista quiero agregar un premio a un artista para actualizar su información.                            | Alejandra Pinzón            |
 | [HU015](HU015) | Agregar un álbum a un artista            | Como coleccionista quiero agregar un álbum a un artista para actualizar su información.                             |     ofmunozm        |
