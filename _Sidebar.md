@@ -17,6 +17,7 @@
   * [Retrospectiva](Retrospectiva)
 * [Sprint 1](Sprint-1)
   * [Reunión Semana 1 (Video)](https://drive.google.com/file/d/1ikJeV1rPnCtBa5wqcfgOxtV8XqoIvHUD/view?usp=sharing)
+  * [Inventario de pruebas exploratorias](https://docs.google.com/spreadsheets/d/1i_cWGLtSr0srMWVdTFX0dr9CQ6HCE9Uf/edit?usp=sharing&ouid=110940871958111483412&rtpof=true&sd=true)
 * [Sprint 2](Sprint-2)
 * [Sprint 3](Sprint-3)
 
