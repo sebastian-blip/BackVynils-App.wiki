@@ -16,7 +16,7 @@
   * [Reunión Semana 2 (Video parte 2)](https://drive.google.com/file/d/1fxgKV5inZnvdpCsYDJUAqodXp5T_HAX7/view?usp=sharing)
   * [Retrospectiva](Retrospectiva)
 * [Sprint 1](Sprint-1)
-  * [Reunión Semana 1]
+  * [Reunión Semana 1 (Video)](https://drive.google.com/file/d/1ikJeV1rPnCtBa5wqcfgOxtV8XqoIvHUD/view?usp=sharing)
 * [Sprint 2](Sprint-2)
 * [Sprint 3](Sprint-3)
 
