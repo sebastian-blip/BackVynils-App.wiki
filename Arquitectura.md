@@ -19,7 +19,23 @@
 
 ## Estructura Carpetas
 
-src/ └── main/ ├── java/ │ ├── com/example/vinyls/ │ │ ├── MainActivity.kt │ │ └── ui/ │ │ ├── screens/ # Pantallas de la app (Jetpack Compose) │ │ └── viewmodels/ # ViewModels asociados a cada funcionalidad │ ├── network/ │ │ └── NetworkServiceAdapter.kt # Configuración de conexión con el backend │ └── repository/ │ └── ... # Repositorios para la interacción con la API └── res/ ├── drawable/ # Imágenes, íconos, gráficos ├── layout/ # (No usado en Compose, puede estar vacío o para otros recursos) ├── values/ # Strings, colors, themes, etc.                
+src/
+└── main/
+    ├── java/
+    │   ├── com/example/vinyls/
+    │   │   ├── MainActivity.kt
+    │   │   └── ui/
+    │   │       ├── screens/         # Pantallas de la app (Jetpack Compose)
+    │   │       └── viewmodels/       # ViewModels asociados a cada funcionalidad
+    │   ├── network/
+    │   │   └── NetworkServiceAdapter.kt  # Configuración de conexión con el backend
+    │   └── repository/
+    │       └── ...                   # Repositorios para la interacción con la API
+    └── res/
+        ├── drawable/                 # Imágenes, íconos, gráficos
+        ├── layout/                   # (No usado en Compose, puede estar vacío o para otros recursos)
+        ├── values/                   # Strings, colors, themes, etc.
+      
 
 ## Resumen rápido de roles:
 
