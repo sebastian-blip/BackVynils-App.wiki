@@ -19,7 +19,7 @@
 * [Sprint 1](Sprint-1)
   * [Reunión Semana 1 (Video)](https://drive.google.com/file/d/1ikJeV1rPnCtBa5wqcfgOxtV8XqoIvHUD/view?usp=sharing)
   * [Reunión Semanaa 2 (Acta Semana 2)](https://drive.google.com/file/d/1t7ilnwH_ETbSc39W4-FlNoCT3IoYxxXF/view?usp=sharing)
-  * [Inventario de pruebas exploratorias](https://docs.google.com/spreadsheets/d/1i_cWGLtSr0srMWVdTFX0dr9CQ6HCE9Uf/edit?usp=sharing&ouid=110940871958111483412&rtpof=true&sd=true)
+  * [Inventario de pruebas exploratorias](https://drive.google.com/file/d/18VK3lpVwDejPoZJuWrK3-8EAO3SGrvjB/view?usp=sharing)
   * [Estrategia de pruebas](https://drive.google.com/file/d/1uHtwlqvd1kfjvfjdFTkD5aTZJ8xf0-cb/view?usp=sharing)
 * [Sprint 2](Sprint-2)
 * [Sprint 3](Sprint-3)
