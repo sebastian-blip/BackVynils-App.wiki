@@ -34,3 +34,15 @@
 | network/NetworkServiceAdapter  | Conexión al backend                 |
 | res/                           | Recursos visuales                   |
 
+## Diagrama de contexto
+
+![Diagrama de Contexto](https://github.com/user-attachments/assets/f9d0796b-155e-49be-bf61-15475a2aa2a9)
+
+## Diagrama de clases
+
+![Diagrama de clases](https://github.com/user-attachments/assets/e7796d6a-debf-42be-82bf-d7917989f603)
+
+## Modelo GUI 
+
+https://www.figma.com/design/hoJ2IrMLkAUkbVtrmVuZrJ/Vynils-App?node-id=0-1&t=LsNM0Ydzt9MYsSW7-1
+
