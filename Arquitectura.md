@@ -42,6 +42,9 @@
 
 ![Diagrama de clases](https://github.com/user-attachments/assets/e7796d6a-debf-42be-82bf-d7917989f603)
 
+## Diagrama de paquetes
+P E N D I E T E
+
 ## Modelo GUI 
 
 https://www.figma.com/design/hoJ2IrMLkAUkbVtrmVuZrJ/Vynils-App?node-id=0-1&t=LsNM0Ydzt9MYsSW7-1
