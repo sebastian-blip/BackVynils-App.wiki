@@ -43,7 +43,7 @@
 ![Diagrama de clases](https://github.com/user-attachments/assets/e7796d6a-debf-42be-82bf-d7917989f603)
 
 ## Diagrama de paquetes
-P E N D I E T E
+![WhatsApp Image 2025-05-03 at 9 26 48 PM](https://github.com/user-attachments/assets/db13081d-5187-4588-a1b8-24f8ea8d02ca)
 
 ## Modelo GUI 
 
