@@ -22,10 +22,9 @@
   * [Inventario de pruebas exploratorias](https://drive.google.com/file/d/18VK3lpVwDejPoZJuWrK3-8EAO3SGrvjB/view?usp=sharing)
   * [Estrategia de pruebas](https://drive.google.com/file/d/1uHtwlqvd1kfjvfjdFTkD5aTZJ8xf0-cb/view?usp=sharing)
   * [Burn Down Chart](Burn-Down-Chart)
-  * [Retrospectiva](Retrospectiva)
+  * [Retrospectiva Sprint 1](Retrospectiva-sprint-1)
 * [Sprint 2](Sprint-2)
   * [Reunión Semana 1 (Video)](https://drive.google.com/file/d/1MpGifb0Qv6V2ToJqPRGryulib5IGMRYN/view?usp=sharing)
-  * [Retrospectiva-sprint-1](Retrospectiva-sprint-1)
 * [Sprint 3](Sprint-3)
 
 
