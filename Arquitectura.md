@@ -43,8 +43,7 @@
 ![Diagrama de clases](https://github.com/user-attachments/assets/e7796d6a-debf-42be-82bf-d7917989f603)
 
 ## Diagrama de paquetes
-![WhatsApp Image 2025-05-03 at 9 26 48 PM](https://github.com/user-attachments/assets/db13081d-5187-4588-a1b8-24f8ea8d02ca)
-[Diagrama en diagrams.net (draw.io)](https://drive.google.com/file/d/1LnSPu_CHQwhJaFV2609ROJp_S2N8jl_g/view?usp=sharing)
+![Paquetes_Vynils drawio](https://github.com/user-attachments/assets/1ba8c120-813f-489a-af0e-ac2cb65d6844)
 
 
 ## Modelo GUI 
