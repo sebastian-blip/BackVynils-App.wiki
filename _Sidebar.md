@@ -7,6 +7,10 @@
 ----------------------
 ### Prototipo
 * [Prototipo](Prototipo)
+
+----------------------
+### Buenas practicas y optimizaciòn
+* [Iterraciòn 2](Iteracion2)
 ----------------------
 ### Historias de usuario
 * [Historias de Usuario](Historias-de-usuario#listado-de-historias-de-usuario)
