@@ -3,6 +3,7 @@
 * [Contrato](Contrato)
 * [Flujo de trabajo](Flujo-de-trabajo)
 * [Arquitectura](Arquitectura)
+* [Velocidad del equipo](Velocidad-del-equipo)
 ----------------------
 ### Prototipo
 * [Prototipo](Prototipo)
