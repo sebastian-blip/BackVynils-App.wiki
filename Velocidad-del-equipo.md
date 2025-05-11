@@ -35,12 +35,15 @@ En el inception se realizó una estimación de las tareas del product backlog. S
 | 60  | Agregar álbum a un artista| 2 |
 | 30  | Agregar álbum a un artista| 1 |
 
-Para la ****Iteración 1**** (Sprint 1) se realizó el cálculo de la velocidad del equipo, teniendo en cuenta la experiencia en el tipo de producto a desarrollar, tecnologías que se utilizaron y la disponibilidad de cada uno de los integrantes. 
+Para la ****ITERACION 1**** (Sprint 1) se realizó el cálculo de la velocidad del equipo, teniendo en cuenta la experiencia en el tipo de producto a desarrollar, tecnologías que se utilizaron y la disponibilidad de cada uno de los integrantes. 
 
-Estimación en Story Points: 48 
-Tiempo estimado por DEV: 6 - 8 horas por Sprint
+| Estimación en Story  | Tiempo estimado por DEV      |
+|----------------------|------------------------------|
+|       48             | 6 - 8 horas por Sprint       |
 
-En la **iteración 2** se revisan las estimaciones de las tareas basados en la experiencia del Sprint 1, se ajustan las que se consideraron necesarias y demás se agregan los bugs identificados como resultado de las pruebas, dentro de la estimación para el Sprint 2. Dado lo anterior, se comprometen más story points de la siguiente manera: 
+En la **ITERACION 2** se revisan las estimaciones de las tareas basados en la experiencia del Sprint 1, se ajustan las que se consideraron necesarias y demás se agregan los bugs identificados como resultado de las pruebas, dentro de la estimación para el Sprint 2. Dado lo anterior, se comprometen más story points de la siguiente manera: 
 
-Estimación en Story Points: 70
-Tiempo estimado por DEV: 10 - 13 horas por Sprint
+| Estimación en Story  | Tiempo estimado por DEV      |
+|----------------------|------------------------------|
+|       70             | 10 - 13 horas por Sprint     |
+
