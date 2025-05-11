@@ -2,7 +2,7 @@
 
 Este documento describe las buenas prácticas de desarrollo aplicadas en este repositorio para asegurar un código eficiente, robusto y fácil de mantener.
 
-## Componente de Listado de Álbumes
+##  1. Componente de Listado de Álbumes
 
 Este apartado detalla las buenas prácticas específicas implementadas en el componente encargado de mostrar la lista de álbumes.
 
