@@ -52,3 +52,6 @@ En la implementación de la interfaz de usuario (Screen) , se han aplicado varia
 * **Prevención de Recomposiciones Innecesarias**:
     * El uso de `StateFlow` como fuente de datos para la UI contribuye a **evitar recomposiciones innecesarias** de los Composables. La UI solo se actualiza cuando el estado realmente cambia.
     * Se **evita realizar trabajo costoso en el hilo principal**, ya que la lógica de carga y procesamiento se realiza en hilos de fondo.
+
+* **Estructura desacoplada**: 
+    * Como parte de la microoptimización se ha separado bien la lógica de UI en funciones composables (DataCoverAlbum, AlbumDetailTabs, TabContentTracks, etc.). Esto reduce recomposiciones innecesarias porque Jetpack Compose puede reusar partes no afectadas por cambios de estado.
