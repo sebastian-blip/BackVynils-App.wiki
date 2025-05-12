@@ -22,6 +22,15 @@ Este documento presenta una comparación del rendimiento de la aplicación en di
 
 * **Jetpack Compose:** El uso de memoria asociado a las clases de Jetpack Compose fue comparable entre ambos dispositivos, lo que sugiere un patrón de uso de la interfaz de usuario similar. Es importante seguir las mejores prácticas de gestión del estado en Compose para evitar la retención innecesaria de objetos.
 
+### Pixel 8 Cpu
+
+![cpupixel8](https://github.com/user-attachments/assets/40ddb34a-aed6-496c-a82a-1af21f1590ad)
+
+### Pixel 9 Cpu
+
+![pixel9procou](https://github.com/user-attachments/assets/6ae603de-b3d6-4816-a05c-271bec37947c)
+
+
 ### Análisis de CPU (CPU Traces)
 
 El análisis de las trazas del CPU requiere la exploración de las siguientes pestañas en Android Studio para identificar los "hotspots":
