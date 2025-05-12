@@ -9,9 +9,6 @@
 * [Prototipo](Prototipo)
 
 ----------------------
-### Buenas practicas y optimizaciòn
-* [Iteraciòn 2](Iteracion2)
-----------------------
 ### Historias de usuario
 * [Historias de Usuario](Historias-de-usuario#listado-de-historias-de-usuario)
 ----------------------
@@ -30,6 +27,7 @@
   * [Retrospectiva Sprint 1](Retrospectiva-sprint-1)
 * [Sprint 2](Sprint-2)
   * [Reunión Semana 1 (Video)](https://drive.google.com/file/d/1MpGifb0Qv6V2ToJqPRGryulib5IGMRYN/view?usp=sharing)
+  * [Buenas Practivas y Optimizaciòn](Iteracion2)
 * [Sprint 3](Sprint-3)
 
 
