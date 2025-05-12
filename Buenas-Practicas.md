@@ -5,7 +5,7 @@ Este documento describe las buenas prácticas de desarrollo aplicadas en este re
 
 ### Optimización del Acceso a Datos (Repository)
 
-Para optimizar la obtención de datos, se ha implementado un mecanismo de **caché en memoria**:
+Para optimizar la obtención de datos, se ha implementado un mecanismo de caché en memoria:
 
 * Se utiliza un `MutableList<__>` para almacenar los datos ya descargados.
 * Esta estrategia evita realizar peticiones de red redundantes cuando los mismos datos ya han sido cargados previamente.
