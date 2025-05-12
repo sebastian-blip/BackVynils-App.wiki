@@ -14,7 +14,7 @@ Para optimizar la obtención de datos, se ha implementado un mecanismo de **cach
 Para manejar las operaciones de red de manera eficiente y evitar bloqueos en la interfaz de usuario, se ha adoptado el uso de **concurrencia con `Dispatchers.IO`**:
 
 * La función `withContext(Dispatchers.IO)` envuelve las operaciones de red y el procesamiento de datos (parsing).
-* Esto garantiza que estas tareas se ejecuten en un **hilo de fondo dedicado**, liberando el hilo principal y **previniendo los temidos errores ANR** (Application Not Responding).
+* Esto garantiza que estas tareas se ejecuten en un **hilo de fondo dedicado**, liberando el hilo principal y **previniendo los errores ANR** (Application Not Responding).
 
 La función de suspensión se implementa utilizando `suspendCancellableCoroutine`:
 
