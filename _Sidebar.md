@@ -29,6 +29,8 @@
   * [Reunión Semana 1 (Video)](https://drive.google.com/file/d/1MpGifb0Qv6V2ToJqPRGryulib5IGMRYN/view?usp=sharing)
   * [Buenas Practicas y Optimizaciòn](Buenas-Practicas)
   * [Perfilamiento](Perfilamiento)
+  * [Estrategia de pruebas](https://drive.google.com/file/d/13pcN-J3DJdHN0whcJ5pXfbMpySJE2V9L/view?usp=sharing)
+  * [Resultado pruebas estáticas](Resultado-pruebas-estáticas)
 * [Sprint 3](Sprint-3)
 
 
