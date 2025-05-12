@@ -30,27 +30,15 @@ Este documento presenta una comparación del rendimiento de la aplicación en di
 ![pixel9procou](https://github.com/user-attachments/assets/6ae603de-b3d6-4816-a05c-271bec37947c)
 
 
-### Análisis de CPU (CPU Traces)
+### Conclusiones Comparativas: CPU (CPU Traces) - Pixel 8 vs. Pixel 9 Pro:
 
-El análisis de las trazas del CPU requiere la exploración de las siguientes pestañas en Android Studio para identificar los "hotspots":
+* **Patrones de Uso del CPU: Basándonos en las capturas que me mostraste, ambos dispositivos mostraron actividad en el hilo principal ("Main") y en otros hilos del sistema y de trabajo.
 
-* **Línea de Tiempo del CPU:** Observar los picos de uso del CPU, especialmente en el hilo "**Main**", y correlacionarlos con las interacciones del usuario.
-* **Pestaña Summary:** Proporciona una visión general del uso del CPU por hilo.
-* **Pestaña Top Down:** Muestra las llamadas a funciones comenzando desde la parte superior de la pila, indicando el tiempo total dedicado a cada función y sus hijos.
-* **Pestaña Flame Chart:** Ofrece una representación visual jerárquica del tiempo de ejecución de las funciones, donde la anchura de los bloques indica el consumo de tiempo.
-* **Pestaña Bottom Up:** Agrupa las llamadas a funciones por la función llamada, mostrando el tiempo total acumulado en esas llamadas.
+* **Duración de la Grabación: La duración de la grabación del Pixel 9 Pro (51.39 segundos) fue ligeramente mayor que la del Pixel 8 (alrededor de 41.78 segundos). Esto significa que la traza del Pixel 9 Pro podría contener más eventos y un panorama más extenso del uso del CPU durante un período más largo.
 
-**Próximos Pasos (CPU):** Para ambos dispositivos, se recomienda:
-
-1.  **Seleccionar rangos de tiempo específicos** en la línea de tiempo del CPU que correspondan a interacciones lentas o con alto consumo de batería.
-2.  **Explorar las pestañas "Top Down", "Flame Chart" y "Bottom Up"** buscando funciones dentro del paquete de la aplicación (`com.example.vinyls`) que presenten un alto "Total Time" o bloques anchos y prominentes.
-3.  **Comparar las funciones identificadas como "hotspots"** entre el Pixel 8 y el Pixel 9 Pro para detectar patrones de rendimiento consistentes o diferencias específicas de cada dispositivo.
-4.  **Analizar el hilo principal ("Main")** para identificar cualquier trabajo de larga duración que pueda estar bloqueando la interfaz de usuario.
 
 ### Resumen Comparativo y Próximos Pasos Generales
 
-* **Memoria:** El uso general de la memoria es similar, con la gestión de `EmojiCompat` como un área clave para la optimización en ambos dispositivos. La diferencia en `LoadedApk` en el Pixel 9 Pro requiere una mayor investigación.
+* **Memoria: El uso de memoria general parece similar entre el Pixel 8 y el Pixel 9 Pro, La optimización de EmojiCompat probablemente beneficiaría a ambos dispositivos por igual.
 
-* **CPU:** Un análisis detallado de las trazas del CPU en ambos dispositivos es necesario para identificar los "hotspots" específicos de la aplicación. Comparar estos "hotspots" permitirá enfocar los esfuerzos de optimización del rendimiento del procesador.
-
-La optimización del rendimiento debe abordar los hallazgos tanto del análisis de memoria como del CPU para garantizar una experiencia de usuario fluida y eficiente en una variedad de dispositivos.
+* **Cpu: La visualización de la línea de tiempo del uso del CPU tanto en el Pixel 8 como en el Pixel 9 Pro no revela picos de uso sostenido y extremadamente altos en el hilo principal que indiquen problemas graves de rendimiento a primera vista. Ambos dispositivos muestran actividad en el hilo principal ("Main") que corresponde probablemente a la interacción con la interfaz de usuario, así como actividad en otros hilos de fondo.
