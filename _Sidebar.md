@@ -32,6 +32,8 @@
   * [Perfilamiento](Perfilamiento)
   * [Estrategia de pruebas](https://drive.google.com/file/d/13pcN-J3DJdHN0whcJ5pXfbMpySJE2V9L/view?usp=sharing)
   * [Resultado pruebas estáticas](Resultado-pruebas-estáticas)
+  * [Inventario de pruebas exploratorias](https://docs.google.com/spreadsheets/d/1gpgqWg0vbZumAgNcTXzrwcjL9zBIWUUV/edit?usp=sharing&ouid=110940871958111483412&rtpof=true&sd=true)
+
 * [Sprint 3](Sprint-3)
 
 
