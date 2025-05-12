@@ -27,7 +27,7 @@
   * [Retrospectiva Sprint 1](Retrospectiva-sprint-1)
 * [Sprint 2](Sprint-2)
   * [Reunión Semana 1 (Video)](https://drive.google.com/file/d/1MpGifb0Qv6V2ToJqPRGryulib5IGMRYN/view?usp=sharing)
-  * [Buenas Practivas y Optimizaciòn](Buenas Practicas)
+  * [Buenas Practivas y Optimizaciòn](Buenas-Practicas)
 * [Sprint 3](Sprint-3)
 
 
