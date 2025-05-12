@@ -18,7 +18,6 @@ Este documento presenta una comparación del rendimiento de la aplicación en di
 
 * **`EmojiCompat`:** La biblioteca `androidx.emoji2.text.EmojiCompat` mostró un uso de memoria retenida idéntico de aproximadamente 352 MB en ambos dispositivos, señalándola como un área clave para la optimización. La alta retención constante sugiere que la forma en que se cargan o gestionan los recursos de emojis podría ser ineficiente.
 
-* **`LoadedApk`:** Se observó una diferencia significativa en la memoria retenida por `android.app.LoadedApk`. El Pixel 9 Pro retuvo ~35.5 MB, mientras que el Pixel 8 solo ~11.1 MB. Esta variación podría deberse a diferencias en la implementación del sistema operativo, la gestión de procesos o el estado específico de la aplicación en el momento de la captura en cada dispositivo. Si el alto consumo en el Pixel 9 Pro es consistente, merecería una investigación para identificar posibles fugas de referencias relacionadas con la gestión de paquetes de la aplicación.
 
 * **Jetpack Compose:** El uso de memoria asociado a las clases de Jetpack Compose fue comparable entre ambos dispositivos, lo que sugiere un patrón de uso de la interfaz de usuario similar. Es importante seguir las mejores prácticas de gestión del estado en Compose para evitar la retención innecesaria de objetos.
 
