@@ -39,6 +39,6 @@ Este documento presenta una comparación del rendimiento de la aplicación en di
 
 ### Resumen Comparativo y Próximos Pasos Generales
 
-* **Memoria: El uso de memoria general parece similar entre el Pixel 8 y el Pixel 9 Pro, La optimización de EmojiCompat probablemente beneficiaría a ambos dispositivos por igual.
+* **Memoria**: El uso de memoria general parece similar entre el Pixel 8 y el Pixel 9 Pro, La optimización de EmojiCompat probablemente beneficiaría a ambos dispositivos por igual.
 
-* **Cpu: La visualización de la línea de tiempo del uso del CPU tanto en el Pixel 8 como en el Pixel 9 Pro no revela picos de uso sostenido y extremadamente altos en el hilo principal que indiquen problemas graves de rendimiento a primera vista. Ambos dispositivos muestran actividad en el hilo principal ("Main") que corresponde probablemente a la interacción con la interfaz de usuario, así como actividad en otros hilos de fondo.
+* **Cpu**: La visualización de la línea de tiempo del uso del CPU tanto en el Pixel 8 como en el Pixel 9 Pro no revela picos de uso sostenido y extremadamente altos en el hilo principal que indiquen problemas graves de rendimiento a primera vista. Ambos dispositivos muestran actividad en el hilo principal ("Main") que corresponde probablemente a la interacción con la interfaz de usuario, así como actividad en otros hilos de fondo.
