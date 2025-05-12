@@ -60,11 +60,9 @@ En la implementación de la interfaz de usuario (Screen) , se han aplicado varia
 ### Evitar ANR
 
 * **Concurrencia** :
-
  * La función `withContext(Dispatchers.IO)` envuelve las operaciones de red y el procesamiento de datos (parsing).
  * Esto garantiza que estas tareas se ejecuten en un **hilo de fondo dedicado**, liberando el hilo principal y **previniendo los errores ANR** (Application Not Responding).
 
 * **control de excepciones**:
-
  * El uso de estructuras try-catch ayuda a reducir el riesgo de generar ANRs (Application Not Responding) al manejar de forma segura errores inesperados durante la ejecución del código
 
