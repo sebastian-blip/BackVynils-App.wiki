@@ -3,9 +3,11 @@
 Este documento presenta una comparación del rendimiento de la aplicación en dispositivos Pixel 8 y Pixel 9 Pro, basada en el análisis de Heap Dumps (memoria) y CPU Traces (uso del procesador).
 
 ### Pixel 8 Memoria 
+
 ![Pixel 8 Memoria](https://github.com/user-attachments/assets/b6c6541b-6437-4aa3-9857-54d4c295d38a)
 
 ### Pixel 9 Memoria 
+
 ![Pixel 9 Memoria](https://github.com/user-attachments/assets/267aad15-5792-4a8b-b457-5ce13425f07b)
 
 
