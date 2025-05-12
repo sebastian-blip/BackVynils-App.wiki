@@ -40,15 +40,3 @@ La captura muestra el panel **Inspections** de Android Studio para el proyecto *
 
 ---
 
-> **Inspección destacada:**  
-> `Use TOML Version Catalog Instead`  
->  
-> Se sugiere migrar la gestión de dependencias de Gradle a un **Version Catalog** (`libs.versions.toml`), que centraliza todas las versiones en un solo fichero y ofrece autocompletado y mantenimiento más sencillo.
-
----
-
-**Próximos pasos recomendados**  
-1. Corregir primero las advertencias de **Correctness** y **Performance**.  
-2. Eliminar recursos no usados y ajustar las imágenes a sus carpetas `drawable-*-dpi`.  
-3. Resolver los typos y aplicar los “quick-fixes” (Alt+Enter) en Kotlin/Java.  
-4. Considerar la migración al **Version Catalog** para modernizar tu configuración de Gradle.
