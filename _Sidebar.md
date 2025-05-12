@@ -28,7 +28,7 @@
 * [Sprint 2](Sprint-2)
   * [Reunión Semana 1 (Video)](https://drive.google.com/file/d/1MpGifb0Qv6V2ToJqPRGryulib5IGMRYN/view?usp=sharing)
   * [Buenas Practivas y Optimizaciòn](Buenas-Practicas)
-  * [Perfilamiento] (Perfilamiento)
+  * [Perfilamiento](Perfilamiento)
 * [Sprint 3](Sprint-3)
 
 
