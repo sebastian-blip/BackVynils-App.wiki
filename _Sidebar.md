@@ -36,5 +36,8 @@
   * [Retrospectiva Sprint 2](Retrospectiva-sprint-2)
 
 * [Sprint 3](Sprint-3)
+  * [Reunión semana 7 (Acta semana 7)](https://drive.google.com/file/d/1Du6LK3uwC4wdqHgl8Zwk_4o4pBi3J3dI/view?usp=drive_link)
+
+
 
 
