@@ -16,6 +16,27 @@ Aumentamos el contraste entre el texto y el fondo:
 
 Esto garantiza que el texto del botón sea claramente visible sobre su fondo.
 
+## Home
+
+| Identificación | Detalle 1 | Ajuste    |
+|----------------|-----------|-----------|
+| ![image](https://github.com/user-attachments/assets/f0a7920c-c5e3-4c4c-941c-ad0f85ba5d9f) | ![image](https://github.com/user-attachments/assets/3e73de12-318a-4d83-90ca-aab68b658cb9) | <img width="306" alt="Captura de pantalla 2025-05-23 a la(s) 11 48 30 a m" src="https://github.com/user-attachments/assets/9ccfd721-fc1d-4cd6-b7fa-4119ee573ac3" /> |
+
+Android Accessibility Scanner identificó que múltiples elementos de tipo imagen —como los avatares de artistas y las portadas de álbumes— compartían descripciones genéricas:
+
+* `"Avatar de"`
+* `"Cover del álbum"`
+
+Este tipo de descripciones no aporta suficiente información para usuarios que utilizan lectores de pantalla, ya que no permiten diferenciar fácilmente entre elementos similares.
+
+**Acción tomada:**  
+Se actualizaron las `contentDescription` de cada imagen para que fueran **únicas y descriptivas**, incluyendo el nombre del artista o el título del álbum junto con el nombre del intérprete.
+
+## Home
+
+| Identificación | Detalle 1 | Ajuste    |
+|----------------|-----------|-----------|
+| ![image](https://github.com/user-attachments/assets/f0a7920c-c5e3-4c4c-941c-ad0f85ba5d9f) | ![image](https://github.com/user-attachments/assets/3e73de12-318a-4d83-90ca-aab68b658cb9) | <img width="306" alt="Captura de pantalla 2025-05-23 a la(s) 11 48 30 a m" src="https://github.com/user-attachments/assets/9ccfd721-fc1d-4cd6-b7fa-4119ee573ac3" /> |
 
 
 
