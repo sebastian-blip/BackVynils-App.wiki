@@ -32,11 +32,13 @@ Este tipo de descripciones no aporta suficiente información para usuarios que u
 **Acción tomada:**  
 Se actualizaron las `contentDescription` de cada imagen para que fueran **únicas y descriptivas**, incluyendo el nombre del artista o el título del álbum junto con el nombre del intérprete.
 
-## Home
+## Lista de artistas
 
 | Identificación | Detalle 1 | Ajuste    |
 |----------------|-----------|-----------|
-| ![image](https://github.com/user-attachments/assets/f0a7920c-c5e3-4c4c-941c-ad0f85ba5d9f) | ![image](https://github.com/user-attachments/assets/3e73de12-318a-4d83-90ca-aab68b658cb9) | <img width="306" alt="Captura de pantalla 2025-05-23 a la(s) 11 48 30 a m" src="https://github.com/user-attachments/assets/9ccfd721-fc1d-4cd6-b7fa-4119ee573ac3" /> |
+| <img width="257" alt="Captura de pantalla 2025-05-23 a la(s) 11 53 17 a m" src="https://github.com/user-attachments/assets/192f1bfd-9215-4edc-a96c-751a1df53a6e" /> | <img width="258" alt="Captura de pantalla 2025-05-23 a la(s) 11 53 10 a m" src="https://github.com/user-attachments/assets/539b919b-9e22-4df1-a4f5-80234873b8bc" /> |  |
+
+
 
 
 
