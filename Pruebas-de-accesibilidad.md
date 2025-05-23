@@ -91,6 +91,23 @@ Esto activó la advertencia:
 ** ¿Qué se hizo para solucionarlo?**  
 Se ajustó la propiedad `contentDescription` para cada imagen, incluyendo información contextual adicional como el nombre de la canción o el propósito del ítem (por ejemplo: `"Portada del álbum Buscando América - canción Desapariciones"`). Esto asegura que cada imagen tenga una descripción única y significativa para usuarios con discapacidad visual.
 
+## Crear premio
+
+| Identificación | Detalle 1 | Ajuste    |
+|----------------|-----------|-----------|
+|![image](https://github.com/user-attachments/assets/8c202395-7800-45a0-904f-7ea40502120d) | ![image](https://github.com/user-attachments/assets/5fe945fb-13d4-4af0-b585-78f3ee11d438) | <img width="289" alt="Captura de pantalla 2025-05-23 a la(s) 12 37 16 p m" src="https://github.com/user-attachments/assets/ea4e4864-0dd2-4dd5-9773-48c54c621189" /> |
+
+Durante el análisis con **Android Accessibility Scanner**, se identificó un problema de contraste en el botón de acción de la pantalla "Crear Premios". El contraste entre el texto blanco (`#FFFFFF`) y el fondo rosado (`#E57373`) era de **2.99:1**, por debajo del mínimo recomendado de **4.5:1**.
+
+Esto generó la advertencia:
+
+> **Text contrast**  
+> Consider increasing this item's text foreground to background contrast ratio.
+
+¿Qué se hizo para solucionarlo?
+Se ajustó el color del fondo del botón oscureciendo para resaltar el texto. 
+
+
 
 
 
