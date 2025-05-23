@@ -88,7 +88,7 @@ Esto activó la advertencia:
 > **Item descriptions**  
 > Multiple items have the same description.
 
-** ¿Qué se hizo para solucionarlo?**  
+¿Qué se hizo para solucionarlo?
 Se ajustó la propiedad `contentDescription` para cada imagen, incluyendo información contextual adicional como el nombre de la canción o el propósito del ítem (por ejemplo: `"Portada del álbum Buscando América - canción Desapariciones"`). Esto asegura que cada imagen tenga una descripción única y significativa para usuarios con discapacidad visual.
 
 ## Crear premio
