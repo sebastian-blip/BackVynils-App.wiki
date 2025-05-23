@@ -58,6 +58,51 @@ Esto generó la siguiente advertencia:
 
 Se personalizó la propiedad `contentDescription` de cada elemento para incluir tanto el **nombre del álbum** como la **fecha de lanzamiento**, logrando una descripción más completa y única por ítem.
 
+## Lista de album
+
+| Identificación | Detalle 1 | Ajuste    |
+|----------------|-----------|-----------|
+|![image](https://github.com/user-attachments/assets/d7bd46d8-b202-456e-b1f4-5efe16a30878) | ![image](https://github.com/user-attachments/assets/00599b70-f7cc-43d4-aa7b-0da60485267a) 
+![image](https://github.com/user-attachments/assets/4449a8a4-44ac-45ae-b80a-077f819fedaa) | <img width="260" alt="Captura de pantalla 2025-05-23 a la(s) 12 28 20 p m" src="https://github.com/user-attachments/assets/787f3a13-7541-4c3b-a93e-2b16e1e215a7" />|
+
+Durante las pruebas de accesibilidad con **Android Accessibility Scanner**, se realizaron dos acciones clave:
+
+-Se ajustó correctamente la etiqueta de accesibilidad del botón de navegación "siguiente página"**, eliminando el tipo redundante (`button`) en el `contentDescription`. Esto resolvió la advertencia del tipo **Item type label**.
+
+- ⚠️ **El OCR del escáner detectó fragmentos de texto parcialmente visibles en las portadas de discos**, como `"rubén"`, `"Seis del Solar"`, `"ARSANDO"` o `"Caen"`. Aunque estos textos ya están incorporados correctamente en las etiquetas de accesibilidad (`contentDescription`) de los discos, el escáner los interpreta como texto no expuesto debido a cómo están visualmente dispuestos o embebidos en las imágenes.
+
+Este comportamiento no representa un error funcional de accesibilidad en la app, sino una limitación del reconocimiento óptico de caracteres (OCR) de la herramienta. Se recomienda complementar las pruebas con validación por parte de usuarios reales utilizando lectores de pantalla como TalkBack.
+
+## Detalle Album
+
+| Identificación | Detalle 1 | Ajuste    |
+|----------------|-----------|-----------|
+|![image](https://github.com/user-attachments/assets/71cfcf9c-d0d1-42b1-a10a-b48376011607) | ![image](https://github.com/user-attachments/assets/7df30197-4788-4555-8126-77908d01037a) | <img width="268" alt="Captura de pantalla 2025-05-23 a la(s) 12 33 50 p m" src="https://github.com/user-attachments/assets/2760a4e4-c72c-4fd7-841d-2b9577f43f2d" />|
+
+Durante la evaluación con **Android Accessibility Scanner**, se detectó un problema de descripciones duplicadas (`contentDescription`) en elementos de imagen asociados a la portada del álbum *Buscando América*. Aparecía tanto en la vista de detalle del álbum como en la lista de canciones del mismo, con la descripción genérica:
+
+> **"Cover del álbum"**
+
+Esto activó la advertencia:
+
+> **Item descriptions**  
+> Multiple items have the same description.
+
+** ¿Qué se hizo para solucionarlo?**  
+Se ajustó la propiedad `contentDescription` para cada imagen, incluyendo información contextual adicional como el nombre de la canción o el propósito del ítem (por ejemplo: `"Portada del álbum Buscando América - canción Desapariciones"`). Esto asegura que cada imagen tenga una descripción única y significativa para usuarios con discapacidad visual.
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
