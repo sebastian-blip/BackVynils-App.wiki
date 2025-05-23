@@ -46,6 +46,40 @@ En la prueba realizada sobre la pantalla de listado paginado de artistas, la her
 |----------------|-----------|-----------|
 | ![image](https://github.com/user-attachments/assets/3684f66f-eeaf-498a-89dd-661f4c0fd670) | ![image](https://github.com/user-attachments/assets/0e57d3ed-c058-431e-8855-4601753cb4cf) | <img width="264" alt="Captura de pantalla 2025-05-23 a la(s) 12 14 52 p m" src="https://github.com/user-attachments/assets/b9be4bfc-5fa5-4bcc-8e53-3e1d8d877d91" />|
 
+Durante el escaneo con **Android Accessibility Scanner**, se encontró que varios elementos de texto tenían la misma `contentDescription`. Por ejemplo:
+
+- `Lanzamiento: 1984-08-01` para *Buscando América*
+- `Lanzamiento: 1984-08-01` para *Poeta del pueblo*
+
+Esto generó la siguiente advertencia:
+
+> **Item descriptions**  
+> Multiple items have the same description.
+
+---
+
+#### 📌 Causa e implicaciones
+
+El problema surge cuando los elementos en una lista visualmente se ven distintos (por nombre, imagen, contexto), pero comparten exactamente la misma descripción accesible. Esto provoca ambigüedad para los usuarios que dependen de lectores de pantalla como **TalkBack**, dificultando la navegación y comprensión de los contenidos.
+
+---
+
+#### ✅ Solución aplicada
+
+Se personalizó la propiedad `contentDescription` de cada elemento para incluir tanto el **nombre del álbum** como la **fecha de lanzamiento**, logrando una descripción más completa y única por ítem.
+
+---
+
+#### 🛠️ Ejemplo implementado
+
+```kotlin
+Text(
+    text = "Lanzamiento: 1984-08-01",
+    modifier = Modifier.semantics {
+        contentDescription = "Buscando América lanzado el 1 de agosto de 1984"
+    }
+)
+
 
 
 
