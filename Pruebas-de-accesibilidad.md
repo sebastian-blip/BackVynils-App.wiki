@@ -12,7 +12,7 @@ Este documento resume los ajustes realizados en la aplicación con el objetivo d
 Aumentamos el contraste entre el texto y el fondo:
 
 * Cambiamos el color del botón de envío de #E57373 a un tono más oscuro como #D32F2F.
-* Mantenemos el texto en blanco (#FFFFFF), lo que asegura un ratio de contraste mínimo de 4.5:1 como exige [WCAG 2.1 AA](https://www.w3.org/TR/WCAG21/).
+* Mantenemos el texto en blanco (#FFFFFF), lo que asegura un ratio de contraste mínimo de 4.5:1 como exige WCAG 2.1 AA
 
 Esto garantiza que el texto del botón sea claramente visible sobre su fondo.
 
