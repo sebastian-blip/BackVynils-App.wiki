@@ -40,11 +40,12 @@ Se actualizaron las `contentDescription` de cada imagen para que fueran **única
 
 En la prueba realizada sobre la pantalla de listado paginado de artistas, la herramienta Android Accessibility Scanner no arrojó ninguna sugerencia. Esto significa que no se detectaron problemas evidentes relacionados con accesibilidad como contraste, descripciones duplicadas o etiquetas ausentes.
 
-## Lista de artistas
+## Detalle de artista
 
 | Identificación | Detalle 1 | Ajuste    |
 |----------------|-----------|-----------|
-| <img width="257" alt="Captura de pantalla 2025-05-23 a la(s) 11 53 17 a m" src="https://github.com/user-attachments/assets/192f1bfd-9215-4edc-a96c-751a1df53a6e" /> | <img width="258" alt="Captura de pantalla 2025-05-23 a la(s) 11 53 10 a m" src="https://github.com/user-attachments/assets/539b919b-9e22-4df1-a4f5-80234873b8bc" /> |  |
+| ![image](https://github.com/user-attachments/assets/3684f66f-eeaf-498a-89dd-661f4c0fd670) | ![image](https://github.com/user-attachments/assets/0e57d3ed-c058-431e-8855-4601753cb4cf) | <img width="264" alt="Captura de pantalla 2025-05-23 a la(s) 12 14 52 p m" src="https://github.com/user-attachments/assets/b9be4bfc-5fa5-4bcc-8e53-3e1d8d877d91" />|
+
 
 
 
