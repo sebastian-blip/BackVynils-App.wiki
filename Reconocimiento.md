@@ -59,3 +59,4 @@ Un elemento no tiene una etiqueta de contenido accesible.
 ![cpu](https://github.com/user-attachments/assets/514fe77c-d20e-408c-b380-9c277b6cde8a)
 
 - Video de navegación Robo  
+https://storage.googleapis.com/test-lab-ywx6sfjx515yu-m5r9awdx8dd8z/web-build_20250524_h7t3/redfin-30-en_US-portrait/video.mp4
