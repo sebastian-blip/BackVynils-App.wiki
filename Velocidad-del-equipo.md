@@ -47,3 +47,9 @@ En la **ITERACION 2** se revisan las estimaciones de las tareas basados en la ex
 |----------------------|------------------------------|
 |       70             | 10 - 13 horas por Sprint     |
 
+En la **ITERACION 3** se revisan las estimaciones de las tareas basados en la experiencia del Sprint 2. Como punto inicial se inicia la platificación con un carry over correspondiente a lo relacionado con la HU de listar artistas, la cual no pasó las pruebas en la revisión del PR, teniendo en cuenta esto y que se deben adicionar 2 HU más para cumplir con el MVP, se agregan todas las tareas pendientes para cumplir el objetivo planteado. El equipo realiza las estimaciones de cada una de las tareas propuestas para el Sprint 3. Teniendo en cuenta lo anterior, se comprometen más story points de la siguiente manera: 
+
+| Estimación en Story  | Tiempo estimado por DEV      |
+|----------------------|------------------------------|
+|       69             | 10 - 13 horas por Sprint     |
+
