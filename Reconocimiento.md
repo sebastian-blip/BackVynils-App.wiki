@@ -60,11 +60,9 @@ Un elemento no tiene una etiqueta de contenido accesible.
 
 **Anexos:**  
 - Capturas de pantalla de errores de contraste  
-
-      ![contraste](https://github.com/user-attachments/assets/437b8fdc-1bfd-4411-a46c-35e90ed25d4a)
+![contraste](https://github.com/user-attachments/assets/437b8fdc-1bfd-4411-a46c-35e90ed25d4a)
 
 - Gráfica de uso de CPU y memoria  
-
-      ![cpu](https://github.com/user-attachments/assets/514fe77c-d20e-408c-b380-9c277b6cde8a)
+![cpu](https://github.com/user-attachments/assets/514fe77c-d20e-408c-b380-9c277b6cde8a)
 
 - Video de navegación Robo  
