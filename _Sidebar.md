@@ -40,7 +40,9 @@
   * [Reunión semana 8 (Acta semana 8)](https://drive.google.com/file/d/1C81AKFA6wErQiyp_e06nOsvCaBrGv0eA/view?usp=sharing)
   * [Resultado Pruebas](Resultado-Pruebas)
     * [Pruebas de accesibilidad](Pruebas-de-accesibilidad)
-     * [Perfilamiento](Perfilamiento-2)
+    * [Perfilamiento](Perfilamiento-2)
+    * [Reconocimiento](Reconocimiento)
+
   * [Buenas Practicas y Optimizaciòn](Buenas-Practicas-Sprint3)
 
 
