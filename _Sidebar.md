@@ -38,6 +38,7 @@
 * [Sprint 3](Sprint-3)
   * [Reunión semana 7 (Acta semana 7)](https://drive.google.com/file/d/1Du6LK3uwC4wdqHgl8Zwk_4o4pBi3J3dI/view?usp=drive_link)
   * [Reunión semana 8 (Acta semana 8)](https://drive.google.com/file/d/1C81AKFA6wErQiyp_e06nOsvCaBrGv0eA/view?usp=sharing)
+  * [Estrategia de Pruebas](https://drive.google.com/file/d/18b8uLhtD5DOxhx5Ykao_DaNFb_Mb_QCv/view?usp=sharing)
   * [Resultado Pruebas](Resultado-Pruebas)
     * [Pruebas de accesibilidad](Pruebas-de-accesibilidad)
     * [Perfilamiento](Perfilamiento-2)
