@@ -23,7 +23,7 @@
   * [Reunión Semanaa 2 (Acta Semana 2)](https://drive.google.com/file/d/1t7ilnwH_ETbSc39W4-FlNoCT3IoYxxXF/view?usp=sharing)
   * [Inventario de pruebas exploratorias](https://drive.google.com/file/d/18VK3lpVwDejPoZJuWrK3-8EAO3SGrvjB/view?usp=sharing)
   * [Estrategia de pruebas](https://drive.google.com/file/d/1uHtwlqvd1kfjvfjdFTkD5aTZJ8xf0-cb/view?usp=sharing)
-  * [Burn Down Chart](Burn-Down-Chart)
+  * [Burn Down Chart](Burndown-Chart)
   * [Retrospectiva Sprint 1](Retrospectiva-sprint-1)
 * [Sprint 2](Sprint-2)
   * [Reunión Semana 1 (Video)](https://drive.google.com/file/d/1MpGifb0Qv6V2ToJqPRGryulib5IGMRYN/view?usp=sharing)
