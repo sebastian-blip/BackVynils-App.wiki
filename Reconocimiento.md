@@ -1,12 +1,5 @@
 # Informe de Pruebas – Firebase Test Lab
 
-**Aplicación:** Vynils  
-**Tipo de prueba:** Robo Test  
-**Dispositivo:** Pixel 5  
-**Nivel de API:** 30  
-**Idioma:** Inglés (Estados Unidos)  
-**Duración:** 5 min 11 s  
-**Fecha:** 24/05/2025, 9:40 p.m.
 
 ---
 
