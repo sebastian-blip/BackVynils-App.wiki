@@ -42,6 +42,7 @@
     * [Pruebas de accesibilidad](Pruebas-de-accesibilidad)
     * [Perfilamiento](Perfilamiento-2)
     * [Reconocimiento](Reconocimiento)
+    * [Pruebas E2E](E2E)
 
   * [Buenas Practicas y Optimizaciòn](Buenas-Practicas-Sprint3)
 
